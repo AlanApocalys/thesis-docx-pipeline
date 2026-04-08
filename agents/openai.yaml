@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis DOCX Pipeline"
+  short_description: "提取格式要求与资源并重组论文正文 Word 文档"
+  default_prompt: "Use $thesis-docx-pipeline to extract format requirements and thesis resources from local .docx files, then rebuild the final thesis body .docx."
